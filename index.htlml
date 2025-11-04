@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sevgililər üçün Kreativ Hədiyyələr</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff5f7;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background: #ff7aa8;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    .gift-card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .gift-card h2 {
+      margin-top: 0;
+      color: #ff4d88;
+    }
+  </style>
+</head>
+<body>
+  <header>Sevgililər üçün Kreativ və Trend Hədiyyələr</header>
+  <div class="container">
+
+    <div class="gift-card">
+      <h2>1. Xüsusi Foto Kitab</h2>
+      <p>Sevgilinizlə keçirdiyiniz ən gözəl anlardan ibarət unikal foto kitab hazırlayın.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>2. Adlara Xüsusi Led Lampa</h2>
+      <p>Adlarınızın yazıldığı işıqlı dekor — romantik və estetik hədiyyə.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>3. "Niyə Səni Sevirəm" Qutusu</h2>
+      <p>100 səbəb yazıb gözəl bir qutuya yığın. Hər səbəb sevgili üçün sürpriz olacaq.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>4. Şəxsi Mesajlı Musiqi Plağı</h2>
+      <p>Spotify kodlu və ya fotoşəkilli musiqi plağı — həm dekor, həm xatirə.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>5. Cütlüklər Üçün Macəra Kavanozu</h2>
+      <p>Hər şüşədə yeni bir fəaliyyət: gəzinti, film gecəsi, kiçik səyahət və s.</p>
+    </div>
+
+      <div class="gift-card">
+      <h2>6. TikTok-da Trend Olan "Memory Video Projector"</h2>
+      <p>Kiçik portativ proyektor – sevgilinizlə birlikdə divara xatirə videolarını əks etdirə bilərsiniz.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>7. Personalizasiya Edilən "Love Puzzle"</h2>
+      <p>Sevgilinizin şəkli ilə hazırlanmış puzzle – həm əyləncə, həm də çox romantik bir hədiyyədir.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>8. TikTok Trend: "Message in Capsule"</h2>
+      <p>100 kiçik kapsulun içində qısa romantik mesajlar. Son zamanlarda sevgililərin çox sevdiyi trend hədiyyə.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>9. Şəxsi Foto ilə 3D Kristal</h2>
+      <p>Şəkilinizi lazerlə 3D kristal daşın içinə həkk etdirə bilərsiniz. Çox lüks və xüsusi bir hədiyyədir.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>10. Cütlüklər üçün "TikTok Challenge Jar"</h2>
+      <p>Viral TikTok cütlük çelencələri ilə dolu bank. Hər gün birini seçərək birlikdə əylənə bilərsiniz.</p>
+    </div>
+
+      <div class="gift-card">
+      <h2>11. QR Kodlu Xüsusi Mesaj Kartı</h2>
+      <p>Sevgilinizə özünüzün yaratdığı video, səs və ya məktuba aparan QR kodlu kart. 20-30 yaş aralığında çox populyardır.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>12. Cütlüklər üçün "Mystery Box"</h2>
+      <p>Daxilində random hədiyyələr, tapşırıqlar və sürprizlər olan qutu — trend olan macəra hədiyyəsi.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>13. Xüsusi AI ilə Hazırlanan Sevgi Şeiri</h2>
+      <p>Sizin və sevgilinizin şəkillərinə əsasən personal AI-generated sevgi şeiri — gənclərin çox sevdiyi futuristik hədiyyə.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>14. Spotify Kodlu Mini Akrilik Kart</h2>
+      <p>Üzərində sizin şəkiliniz və romantik mahnınız olan şəffaf kart. TikTok-da çox viral.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>15. "Date Night Wheel" – Görüş Təkəri</h2>
+      <p>Döndür və təsadüfi görüş planı seçilsin: film gecəsi, desert hazırlamaq, gəzinti və s.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>16. Rəqəmsal "Love Story Timeline"</h2>
+      <p>Sizin münasibət tarixçəniz vizual şəkildə — ilk mesaj, ilk görüş, ilk şəkil. Instagrama uyğun dizayn.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>17. "Open When" Məktubları Seti</h2>
+      <p>"Darixanda aç", "Gülümsəmək istəyəndə aç", "Üzgün olanda aç" — çox emosional və trend.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>18. Şəxsi Neon Led Yazısı</h2>
+      <p>Sevgilinizin adı və ya sizin cütlük adınız neon yazı şəklində — gənclərin otaq dekorunda viral olan hədiyyə.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>19. "Couple Bucket List" Poster</h2>
+      <p>Birlikdə etməli olduğunuz 50 şeylik xüsusi poster — hər tamamladıqca qızıldan çıxaran sistem.</p>
+    </div>
+
+    <div class="gift-card">
+      <h2>20. Virtual Reallıqda (VR) Birlikdə Gəzinti Hədiyyəsi</h2>
+      <p>Paris, Tokyo və ya başqa romantik məkanda virtual görüş — texnologiyanı sevən gənclər üçün mükəmməl.</p>
+    </div>
+
+  </div>
+</body>
+</html>
